@@ -5,7 +5,7 @@ Hacker News, arxiv, GitHub Trending, Dev.to에서 CS 뉴스를 자동 수집하�
 ## 기술 스택
 
 - **백엔드**: FastAPI, SQLite, APScheduler
-- **AI**: Google Gemini API (gemini-2.0-flash)
+- **AI**: Google Gemini API (gemini-2.5-flash)
 - **프론트엔드**: React (Vite)
 
 ## 시작하기
